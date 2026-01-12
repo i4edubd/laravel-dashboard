@@ -44,10 +44,15 @@ class CustomerController extends Controller
      *
      * @param  int  $id
      * @return \Illuminate\Http\Response
+     * 
+     * @TODO: Replace mock data with actual database query
+     * @TODO: Add error handling for non-existent customers (404)
+     * @TODO: Example: $customer = Customer::findOrFail($id);
      */
     public function show($id)
     {
-        // In a real application, you would fetch the customer from the database
+        // TEMPORARY: Using mock data for demonstration
+        // In production, replace with: $customer = Customer::findOrFail($id);
         $customer = (object) [
             'id' => $id,
             'name' => 'John Doe',
@@ -78,10 +83,15 @@ class CustomerController extends Controller
      *
      * @param  int  $id
      * @return \Illuminate\Http\Response
+     * 
+     * @TODO: Replace mock data with actual database query
+     * @TODO: Add error handling for non-existent customers (404)
+     * @TODO: Example: $customer = Customer::findOrFail($id);
      */
     public function edit($id)
     {
-        // In a real application, you would fetch the customer from the database
+        // TEMPORARY: Using mock data for demonstration
+        // In production, replace with: $customer = Customer::findOrFail($id);
         $customer = (object) [
             'id' => $id,
             'name' => 'John Doe',

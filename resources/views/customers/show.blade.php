@@ -3,7 +3,9 @@
 @php
     $pageTitle = 'Customer Details';
     $pageSubtitle = 'View complete customer information';
-    $pageActions = '<a href="'.route('customers.edit', $customer->id ?? 1).'" class="btn btn-sm btn-primary">
+    // Fallback to id 1 for demonstration - in production, handle missing customer with 404
+    $customerId = $customer->id ?? 1;
+    $pageActions = '<a href="'.route('customers.edit', $customerId).'" class="btn btn-sm btn-primary">
         <span class="svg-icon svg-icon-2">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
                 <path opacity="0.3" d="M21.4 8.35303L19.241 10.511L13.485 4.755L15.643 2.59595C16.0248 2.21423 16.5426 1.99988 17.0825 1.99988C17.6224 1.99988 18.1402 2.21423 18.522 2.59595L21.4 5.474C21.7817 5.85581 21.9962 6.37355 21.9962 6.91345C21.9962 7.45335 21.7817 7.97122 21.4 8.35303Z" fill="currentColor"/>
