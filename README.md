@@ -6,7 +6,7 @@
 - The offline documentation is available within the theme [Offline documentation page](//localhost:8000/documentation/getting-started/build)
 
 
-- For any theme related questions please contact our [Theme Support](//keenthemes.com/support/)
+- For any theme related questions please contact
 
 
 - Stay tuned for updates via [Twitter](//www.twitter.com/keenthemes) and [Instagram](//www.instagram.com/keenthemes) and 
